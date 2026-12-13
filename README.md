@@ -1,7 +1,4 @@
-# Tetris-Game-CPP
-Tetris Game in C++ - Classic block stacking game with OOP design, scoring, levels and keyboard controls
 # Tetris Game in C++
-
 OOP Project by Zainab Noor (2502929) - BSSE-II-A
 
 ## Features
